@@ -6,3 +6,12 @@ test-results/
 cypress/reports/
 cypress/downloads/
 .DS_Store
+!.env.sample
+playwright-report/
+allure-results/
+allure-report/
+coverage/
+screenshots/
+videos/
+traces/
+*.log
